@@ -1,0 +1,36 @@
+
+console.log("O JavaScript está funcionando!!!");
+
+// comentario de linha simples (Ctrl + ;)
+// alert("Bem-vindo! Olá mundo!")
+
+// let uma variável cujo o conteúdo pode se modificar.
+let nome = "Xuxa"
+
+let idade = 16;
+
+idade = 85;
+
+const escola = "Colégio São Lucas";
+
+var teste = 15;
+teste = 30;
+
+// escola = "teste";
+
+// ver valores das variáveis
+console. log(idade);
+console. log(nome);
+console. log(escola);
+console. log(teste)
+
+
+let numero1= 2;
+let numero2= 3;
+let resultado;
+resultado= numero1 + numero2
+console.log("soma mumero1 e numero2:", resultado)
+
+let nome = (prompt("Qual é seu nome"));
+let idade = number(prompt("Qual é sua idade"));
+console.log('?)
